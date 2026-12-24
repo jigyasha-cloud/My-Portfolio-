@@ -2,7 +2,8 @@
 
 Personal portfolio website showcasing my projects, skills and contact details.
 
-**Live site:** [your-portfolio-link.netlify.app](https://your-portfolio-link.netlify.app)
+**Live site:** 
+jigyasha-webdevelopment.netlify.app
 
 ## About
 
